@@ -1,0 +1,71 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+}
+
+/* container central */
+.container {
+    width: 400px;
+    margin: 80px auto;
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+}
+
+/* título */
+h2 {
+    margin-bottom: 15px;
+}
+
+/* labels */
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+/* inputs */
+input {
+    width: 100%;
+    padding: 6px;
+    margin-top: 3px;
+    border: 1px solid #ccc;
+}
+
+/* botão */
+button {
+    margin-top: 15px;
+    padding: 8px;
+    width: 100%;
+    background: #333;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #555;
+}
+
+/* resultado */
+.resultado {
+    margin-top: 20px;
+    padding-top: 10px;
+    border-top: 1px solid #ccc;
+}
+
+/* classificação */
+.baixo {
+    color: blue;
+}
+
+.normal {
+    color: green;
+}
+
+.sobrepeso {
+    color: orange;
+}
+
+.obesidade {
+    color: red;
+}
